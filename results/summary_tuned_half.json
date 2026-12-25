@@ -1,0 +1,185 @@
+{
+ "informative": [
+  "Computers",
+  "DistalPhalanxOutlineCorrect",
+  "ECG200",
+  "FordA",
+  "FreezerRegularTrain",
+  "GunPoint",
+  "GunPointAgeSpan",
+  "GunPointMaleVersusFemale",
+  "Ham",
+  "HandOutlines",
+  "ItalyPowerDemand",
+  "Lightning2",
+  "SemgHandGenderCh2",
+  "Wafer",
+  "Yoga"
+ ],
+ "medians": {
+  "all": [
+   {
+    "teacher": "mlp",
+    "surrogate": 1,
+    "r2": 0.8567,
+    "agree": 0.9433,
+    "kappa": 0.8203,
+    "d_acc": -0.0062,
+    "acc_teacher": 0.74,
+    "acc_surrogate": 0.7482
+   },
+   {
+    "teacher": "mlp",
+    "surrogate": 2,
+    "r2": 0.9302,
+    "agree": 0.9684,
+    "kappa": 0.91,
+    "d_acc": 0.0,
+    "acc_teacher": 0.74,
+    "acc_surrogate": 0.7482
+   },
+   {
+    "teacher": "qcnn",
+    "surrogate": 1,
+    "r2": 0.9684,
+    "agree": 0.9891,
+    "kappa": 0.9027,
+    "d_acc": -0.0045,
+    "acc_teacher": 0.6838,
+    "acc_surrogate": 0.6838
+   },
+   {
+    "teacher": "qcnn",
+    "surrogate": 2,
+    "r2": 0.9987,
+    "agree": 0.9979,
+    "kappa": 0.9788,
+    "d_acc": 0.0,
+    "acc_teacher": 0.6838,
+    "acc_surrogate": 0.6838
+   },
+   {
+    "teacher": "svm",
+    "surrogate": 1,
+    "r2": 0.7036,
+    "agree": 0.9054,
+    "kappa": 0.7599,
+    "d_acc": -0.0217,
+    "acc_teacher": 0.7869,
+    "acc_surrogate": 0.7482
+   },
+   {
+    "teacher": "svm",
+    "surrogate": 2,
+    "r2": 0.9565,
+    "agree": 0.9892,
+    "kappa": 0.9501,
+    "d_acc": 0.0,
+    "acc_teacher": 0.7869,
+    "acc_surrogate": 0.7663
+   },
+   {
+    "teacher": "wide",
+    "surrogate": 1,
+    "r2": 0.6616,
+    "agree": 0.8233,
+    "kappa": 0.5936,
+    "d_acc": -0.0309,
+    "acc_teacher": 0.7675,
+    "acc_surrogate": 0.7322
+   },
+   {
+    "teacher": "wide",
+    "surrogate": 2,
+    "r2": 0.7495,
+    "agree": 0.8994,
+    "kappa": 0.6305,
+    "d_acc": 0.0,
+    "acc_teacher": 0.7675,
+    "acc_surrogate": 0.7486
+   }
+  ],
+  "informative": [
+   {
+    "teacher": "mlp",
+    "surrogate": 1,
+    "r2": 0.8491,
+    "agree": 0.921,
+    "kappa": 0.821,
+    "d_acc": -0.0162,
+    "acc_teacher": 0.8367,
+    "acc_surrogate": 0.8
+   },
+   {
+    "teacher": "mlp",
+    "surrogate": 2,
+    "r2": 0.9262,
+    "agree": 0.9667,
+    "kappa": 0.9271,
+    "d_acc": 0.0021,
+    "acc_teacher": 0.8367,
+    "acc_surrogate": 0.8633
+   },
+   {
+    "teacher": "qcnn",
+    "surrogate": 1,
+    "r2": 0.9389,
+    "agree": 0.9599,
+    "kappa": 0.883,
+    "d_acc": -0.0055,
+    "acc_teacher": 0.7377,
+    "acc_surrogate": 0.7322
+   },
+   {
+    "teacher": "qcnn",
+    "surrogate": 2,
+    "r2": 0.9973,
+    "agree": 0.9955,
+    "kappa": 0.9659,
+    "d_acc": 0.0,
+    "acc_teacher": 0.7377,
+    "acc_surrogate": 0.7596
+   },
+   {
+    "teacher": "svm",
+    "surrogate": 1,
+    "r2": 0.6738,
+    "agree": 0.88,
+    "kappa": 0.7599,
+    "d_acc": -0.04,
+    "acc_teacher": 0.88,
+    "acc_surrogate": 0.8133
+   },
+   {
+    "teacher": "svm",
+    "surrogate": 2,
+    "r2": 0.9462,
+    "agree": 0.9684,
+    "kappa": 0.9367,
+    "d_acc": 0.0,
+    "acc_teacher": 0.88,
+    "acc_surrogate": 0.8633
+   },
+   {
+    "teacher": "wide",
+    "surrogate": 1,
+    "r2": 0.7168,
+    "agree": 0.8733,
+    "kappa": 0.6466,
+    "d_acc": -0.0254,
+    "acc_teacher": 0.8811,
+    "acc_surrogate": 0.7711
+   },
+   {
+    "teacher": "wide",
+    "surrogate": 2,
+    "r2": 0.8316,
+    "agree": 0.9046,
+    "kappa": 0.783,
+    "d_acc": 0.0044,
+    "acc_teacher": 0.8811,
+    "acc_surrogate": 0.8506
+   }
+  ]
+ }
+}

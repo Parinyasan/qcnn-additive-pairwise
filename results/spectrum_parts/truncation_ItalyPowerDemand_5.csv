@@ -1,0 +1,5 @@
+name,seed,method,level,r2,agree,kappa,const
+ItalyPowerDemand,5,projection,1,0.3165956245401955,0.594,0.1699140881526704,0
+ItalyPowerDemand,5,projection,2,0.8061887167799411,0.986,0.971989804288761,0
+ItalyPowerDemand,5,projection,3,0.9546560265620573,0.991,0.981986886453338,0
+ItalyPowerDemand,5,projection,4,0.9943339158444687,0.995,0.9899916730719959,0

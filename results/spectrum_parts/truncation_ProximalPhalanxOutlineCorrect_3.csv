@@ -1,0 +1,5 @@
+name,seed,method,level,r2,agree,kappa,const
+ProximalPhalanxOutlineCorrect,3,projection,1,0.2716428170748919,0.9450171821305842,0.0,0
+ProximalPhalanxOutlineCorrect,3,projection,2,0.38314027629983005,0.9450171821305842,0.0,0
+ProximalPhalanxOutlineCorrect,3,projection,3,0.8313908098248859,0.9587628865979382,0.3865073787772306,0
+ProximalPhalanxOutlineCorrect,3,projection,4,0.9913207122266678,0.993127147766323,0.9297271190533691,0

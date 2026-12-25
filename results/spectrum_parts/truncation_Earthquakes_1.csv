@@ -1,0 +1,10 @@
+name,seed,method,level,r2,agree,kappa,const
+Earthquakes,1,projection,1,-7.58009267634676,1.0,1.0,1
+Earthquakes,1,projection,2,-12.22687539484821,1.0,1.0,1
+Earthquakes,1,projection,3,-2.7041456501007985,1.0,1.0,1
+Earthquakes,1,projection,4,0.6622109929026309,1.0,1.0,1
+Earthquakes,1,truncation,2,-13.823096122698749,1.0,1.0,1
+Earthquakes,1,truncation,3,-2.0812256163121283,1.0,1.0,1
+Earthquakes,1,truncation,4,0.534499831844872,1.0,1.0,1
+Earthquakes,1,truncation,5,0.7906167327407646,1.0,1.0,1
+Earthquakes,1,truncation,6,0.8430231509547772,1.0,1.0,1

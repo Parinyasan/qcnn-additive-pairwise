@@ -1,0 +1,10 @@
+name,seed,method,level,r2,agree,kappa,const
+MiddlePhalanxOutlineCorrect,0,projection,1,-0.016677716692384825,1.0,1.0,1
+MiddlePhalanxOutlineCorrect,0,projection,2,0.26405134657805884,1.0,1.0,1
+MiddlePhalanxOutlineCorrect,0,projection,3,0.8536736131125889,1.0,1.0,1
+MiddlePhalanxOutlineCorrect,0,projection,4,0.7212482113167396,0.9965635738831615,0.0,1
+MiddlePhalanxOutlineCorrect,0,truncation,2,-3.153736963165649,1.0,1.0,1
+MiddlePhalanxOutlineCorrect,0,truncation,3,0.6732306062676486,1.0,1.0,1
+MiddlePhalanxOutlineCorrect,0,truncation,4,0.7719215800349677,0.9965635738831615,0.0,1
+MiddlePhalanxOutlineCorrect,0,truncation,5,0.8473499327220306,1.0,1.0,1
+MiddlePhalanxOutlineCorrect,0,truncation,6,0.9147951401396761,1.0,1.0,1

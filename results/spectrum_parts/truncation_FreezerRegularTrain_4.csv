@@ -1,0 +1,5 @@
+name,seed,method,level,r2,agree,kappa,const
+FreezerRegularTrain,4,projection,1,-5.969245565191089,0.295,0.01103710644887964,0
+FreezerRegularTrain,4,projection,2,0.4948963324478419,0.96,0.9051228895772749,0
+FreezerRegularTrain,4,projection,3,0.9749751778653858,0.998,0.9950397071443098,0
+FreezerRegularTrain,4,projection,4,0.9573083235101145,0.97,0.9232614890340667,0

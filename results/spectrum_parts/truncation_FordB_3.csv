@@ -1,0 +1,5 @@
+name,seed,method,level,r2,agree,kappa,const
+FordB,3,projection,1,0.05562789611897212,1.0,1.0,1
+FordB,3,projection,2,0.5128189568373411,1.0,1.0,1
+FordB,3,projection,3,0.7150474839485657,1.0,1.0,1
+FordB,3,projection,4,0.8853780000497957,1.0,1.0,1

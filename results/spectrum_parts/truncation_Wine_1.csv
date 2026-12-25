@@ -1,0 +1,10 @@
+name,seed,method,level,r2,agree,kappa,const
+Wine,1,projection,1,-16.11027190052746,0.0,0.0,1
+Wine,1,projection,2,-23.592134684507748,0.0,0.0,1
+Wine,1,projection,3,-28.66505169607581,0.0,0.0,1
+Wine,1,projection,4,-0.9476117989643065,0.7962962962962963,0.0,1
+Wine,1,truncation,2,-30.39253909550506,0.0,0.0,1
+Wine,1,truncation,3,-78.37808495561372,0.0,0.0,1
+Wine,1,truncation,4,-9.39367195338848,0.0,0.0,1
+Wine,1,truncation,5,0.7126231438220998,1.0,1.0,1
+Wine,1,truncation,6,0.7110776792376023,1.0,1.0,1
